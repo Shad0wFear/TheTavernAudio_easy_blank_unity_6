@@ -15,9 +15,9 @@ MonoBehaviour:
   Path: Assets/Fmod_projekt/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639297355642113487
+  lastModified: 639327458468102652
   FileSizes:
-  - Name: 
+  - Name: Desktop
     Value: 1116
   Exists: 1
 --- !u!114 &-4423049401977502347
@@ -75,7 +75,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -5402259942323619119}
   cacheVersion: 131861
-  cacheTime: 639297355642113487
+  cacheTime: 639327458468102652
   SerializableEventsDict:
   - key: event:/amb_tavern_music
     index: 0
@@ -130,8 +130,10 @@ MonoBehaviour:
   Path: Assets/Fmod_projekt/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639297355642098344
-  FileSizes: []
+  lastModified: 639327458468093000
+  FileSizes:
+  - Name: Desktop
+    Value: 4835168
   Exists: 1
 --- !u!114 &5161689875559554366
 MonoBehaviour:

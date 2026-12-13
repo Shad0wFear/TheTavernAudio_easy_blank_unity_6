@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="ParameterPreset" id="{dc5e2ebc-6485-4285-9c22-45c83da4912b}">
 		<property name="name">
-			<value>foot_switcher</value>
+			<value>foot_surface</value>
 		</property>
 		<relationship name="folder">
 			<destination>{cda389f6-0c61-46f2-9ddf-aedd4fceceba}</destination>
